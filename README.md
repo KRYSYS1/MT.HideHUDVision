@@ -39,11 +39,11 @@ res/scripts/client/gui/mods/mod_HideHUDVision.pyc
 
 ## Скриншоты
 
-<img width="1920" height="1080" alt="shot1" src="https://github.com/user-attachments/assets/54fedaf8-6334-4722-95a3-7eca51a18b82" />
+<img width="1920" height="1080" alt="shot1" src="https://github.com/user-attachments/assets/c047e332-21df-43e1-aa8d-44139ace99d6" />
 
-<img width="1920" height="1080" alt="shot2" src="https://github.com/user-attachments/assets/a2a08c9b-e1e1-4855-96d2-61b36bf2204c" />
+<img width="1920" height="1080" alt="shot2" src="https://github.com/user-attachments/assets/899a8ea3-4195-434b-834a-2e12e43629aa" />
 
-<img width="1920" height="1080" alt="shot3" src="https://github.com/user-attachments/assets/ca47b33a-7065-4666-91cd-e8c1c502134e" />
+<img width="1920" height="1080" alt="shot3" src="https://github.com/user-attachments/assets/dd359016-2433-41c1-a91f-08036899f375" />
 
 ## Настройка
 
