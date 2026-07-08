@@ -12,7 +12,7 @@
 
 ## Требования
 
-- Tanki v1.43.0.0 (RU)
+- Tanki v1.актуальная версия.0.0 (RU)
 - Python 2.7 (для сборки)
 - [ModsSettingsAPI](https://github.com/izeberg/modssettingsapi/tree/master) v1.7.0 (опционально, но рекомендуется)
 
@@ -28,7 +28,7 @@
 
 Скопируйте `KRYSYS.HideHUDVision_1.0.0.mtmod` в:
 ```
-<E:\Games\Tanki>\mods\1.43.0.0\
+<...\Tanki>\mods\1.актуальная версия.0.0\
 ```
 
 ## Структура .mtmod
