@@ -187,7 +187,7 @@ def _createTemplate():
                 text=_l10n('language', 'Language'),
                 varName='language',
                 options=_LANG_OPTIONS,
-                value=_LANG_DEFAULT,
+                value=_settings.get('language', _LANG_DEFAULT),
                 tooltip=_l10n('language_tooltip', '{HEADER}Language{/HEADER}{BODY}Language changes after reopening settings{/BODY}')
             ),
             templates.createHotkey(
@@ -267,6 +267,11 @@ def init():
                 template=_createTemplate(),
                 callback=_onSettingsChanged
             ) or dict(_DEFAULT_SETTINGS)
+            saved_lang = _settings.get('language', _LANG_DEFAULT)
+            if saved_lang != _LANG_DEFAULT:
+                _L10N_LANG = None
+                g_modsSettingsApi.state['templates'][_MOD_LINKAGE] = _createTemplate()
+                g_modsSettingsApi.saveState()
         except Exception:
             _settings = dict(_DEFAULT_SETTINGS)
     _callbackId = BigWorld.callback(3.0, _delayedInit)
